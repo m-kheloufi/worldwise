@@ -53,34 +53,6 @@ CSS Modules (styling)
 
 json-server (mock API backend)
 
-📂 Project Structure
-src/
-│
-├── App.tsx # Main router and providers
-├── contexts/ # Global state (Contexts)
-│ ├── CitiesContext.tsx # Manage cities CRUD
-│ └── FakeAuthContext.tsx# Authentication state
-│
-├── pages/ # Page components
-│ ├── Homepage.tsx
-│ ├── Product.tsx
-│ ├── Pricing.tsx
-│ ├── Login.tsx
-│ ├── AppLayout.tsx
-│ ├── ProtectedRoute.tsx
-│ └── PageNotFound.tsx
-│
-├── components/ # Reusable UI & features
-│ ├── CityList.tsx
-│ ├── CountryList.tsx
-│ ├── CityC.tsx
-│ ├── Form.tsx
-│ └── User.tsx
-│
-├── Models/ # TypeScript models
-│ └── City.ts
-│
-└── styles/ (or CSS Modules)
 
 📖 Key Concepts Learned
 🔹 Context API + useReducer
